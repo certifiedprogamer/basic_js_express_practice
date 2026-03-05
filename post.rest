@@ -1,0 +1,22 @@
+GET http://localhost:3000/id/1
+
+###
+
+POST http://localhost:3000/ 
+Content-Type: application/json
+
+{
+"id": 1, "name": "Notebook", "category": "Supplies", "price": 2.25
+}
+
+###
+
+DELETE http://localhost:3000/id/1
+
+###
+
+DELETE http://localhost:3000/category/electronics
+
+###
+
+GET http://localhost:3000/summary
